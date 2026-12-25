@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment overrides (never commit credentials)
+.env.*
+!.env.example
+
+# ROS 2 workspace artifacts
+/install/
+/log/
+
+# Local operating system files
+.DS_Store
