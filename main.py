@@ -1,9 +1,8 @@
+import information_model
 from environment import Environment
 from executor import Executor
 from planner import Planner
 from robot import Robot
-import information_model
-
 
 env = Environment(8, 6, (3, 2))
 robot = Robot("Robot_01", (1, 1), env)
