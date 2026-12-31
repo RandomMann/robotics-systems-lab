@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<robot name="Robot_01">
+
+    <description>Mobile robot for pick-and-place tasks.</description>
+
+    <action>
+        <name>move</name>
+        <parameter>target</parameter>
+        <description>Move the robot to the target position.</description>
+    </action>
+
+    <action>
+        <name>pick</name>
+        <parameter />
+        <description>Pick up an object at the current position.</description>
+    </action>
+
+    <action>
+        <name>place</name>
+        <parameter />
+        <description>Release the carried object at the current position.</description>
+    </action>
+
+</robot>
