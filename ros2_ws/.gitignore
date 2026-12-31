@@ -1,0 +1,18 @@
+# ROS 2 generated files
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# Development tools
+.vscode/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
