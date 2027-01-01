@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'robot_node = robot_control.robot_node:main',
+            'monitor_node = robot_control.monitor_node:main',
         ],
     },
 )
