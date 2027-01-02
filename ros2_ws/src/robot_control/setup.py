@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'robot_node = robot_control.robot_node:main',
             'monitor_node = robot_control.monitor_node:main',
+            'client_node = robot_control.client_node:main',
         ],
     },
 )
